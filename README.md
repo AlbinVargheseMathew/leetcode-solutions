@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 15 | 15 | 0 | 0 |
+| 16 | 16 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 15 days | 15 |
+| 16 days | 16 days | 16 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-17 | 1 |
 | 2026-11-18 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-20 | 1 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-11-28 | 1 |
 | 2026-11-29 | 1 |
 | 2026-11-30 | 1 |
+| 2026-12-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 47% |
-| String | 6 | 40% |
-| Math | 5 | 33% |
-| Two Pointers | 4 | 27% |
+| Array | 7 | 44% |
+| Math | 6 | 38% |
+| String | 6 | 38% |
+| Two Pointers | 4 | 25% |
 | Binary Search | 2 | 13% |
 | Hash Table | 2 | 13% |
-| Bit Manipulation | 1 | 7% |
-| Boyer–Moore String-Search Algorithm | 1 | 7% |
-| Bracket Sequences | 1 | 7% |
-| Knuth–Morris–Pratt Algorithm | 1 | 7% |
+| Bit Manipulation | 1 | 6% |
+| Boyer–Moore String-Search Algorithm | 1 | 6% |
+| Bracket Sequences | 1 | 6% |
+| Dynamic Programming | 1 | 6% |
 
 ## Topics
 
@@ -54,10 +54,12 @@ Contains topicwise list of solved problems.
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
-| [Math](Topics/math/) | 5 |
+| [Math](Topics/math/) | 6 |
+| [Memoization](Topics/memoization/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
