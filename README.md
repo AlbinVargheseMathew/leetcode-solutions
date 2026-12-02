@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 16 | 16 | 0 | 0 |
+| 17 | 17 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 16 days | 16 days | 16 |
+| 17 days | 17 days | 17 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-18 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-20 | 1 |
 | 2026-11-21 | 1 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-11-29 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 1 |
+| 2026-12-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 44% |
-| Math | 6 | 38% |
-| String | 6 | 38% |
-| Two Pointers | 4 | 25% |
-| Binary Search | 2 | 13% |
-| Hash Table | 2 | 13% |
+| Array | 7 | 41% |
+| Math | 6 | 35% |
+| String | 6 | 35% |
+| Two Pointers | 4 | 24% |
+| Binary Search | 2 | 12% |
+| Hash Table | 2 | 12% |
+| Linked List | 2 | 12% |
 | Bit Manipulation | 1 | 6% |
 | Boyer–Moore String-Search Algorithm | 1 | 6% |
 | Bracket Sequences | 1 | 6% |
-| Dynamic Programming | 1 | 6% |
 
 ## Topics
 
@@ -57,7 +57,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 1 |
+| [Linked List](Topics/linked-list/) | 2 |
 | [Math](Topics/math/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
