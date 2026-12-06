@@ -5,20 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 17 | 17 | 0 | 0 |
+| 21 | 21 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 17 days | 17 days | 17 |
+| 21 days | 21 days | 21 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-19 | 1 |
-| 2026-11-20 | 1 |
-| 2026-11-21 | 1 |
-| 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-25 | 1 |
@@ -29,32 +25,40 @@ Contains topicwise list of solved problems.
 | 2026-11-30 | 1 |
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
+| 2026-12-03 | 1 |
+| 2026-12-04 | 1 |
+| 2026-12-05 | 1 |
+| 2026-12-06 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 41% |
-| Math | 6 | 35% |
-| String | 6 | 35% |
-| Two Pointers | 4 | 24% |
-| Binary Search | 2 | 12% |
-| Hash Table | 2 | 12% |
-| Linked List | 2 | 12% |
-| Bit Manipulation | 1 | 6% |
-| Boyer–Moore String-Search Algorithm | 1 | 6% |
-| Bracket Sequences | 1 | 6% |
+| Array | 10 | 48% |
+| Math | 6 | 29% |
+| String | 6 | 29% |
+| Two Pointers | 4 | 19% |
+| Dynamic Programming | 3 | 14% |
+| Binary Search | 2 | 10% |
+| Binary Tree | 2 | 10% |
+| Hash Table | 2 | 10% |
+| Linked List | 2 | 10% |
+| Stack | 2 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 7 |
+| [Array](Topics/array/) | 10 |
 | [Binary Search](Topics/binary-search/) | 2 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 1 |
+| [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 1 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 2 |
@@ -64,9 +68,10 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
-| [Stack](Topics/stack/) | 1 |
+| [Stack](Topics/stack/) | 2 |
 | [String](Topics/string/) | 6 |
 | [String Matching](Topics/string-matching/) | 1 |
+| [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 4 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
