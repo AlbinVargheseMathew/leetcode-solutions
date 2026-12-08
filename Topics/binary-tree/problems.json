@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-08T03:48:07.888Z",
+  "updatedAt": "2026-12-08T22:31:25.229Z",
   "problems": [
     {
       "frontendId": "94",
@@ -64,6 +64,26 @@
           "path": "0101-symmetric-tree/0101-symmetric-tree.py",
           "sha": "2c974e0502fd4543fe483cb3d6fa61d1af6da0f6",
           "lastSyncedAt": "2026-12-08T03:48:07.888Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "104",
+      "title": "Maximum Depth of Binary Tree",
+      "slug": "maximum-depth-of-binary-tree",
+      "problemName": "0104-maximum-depth-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+      "folderPath": "0104-maximum-depth-of-binary-tree/",
+      "readmePath": "0104-maximum-depth-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0104-maximum-depth-of-binary-tree.py",
+          "path": "0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.py",
+          "sha": "f5b73dccd10d11c4384c3651a5412e3755bc8a83",
+          "lastSyncedAt": "2026-12-08T22:31:25.229Z"
         }
       ]
     },
