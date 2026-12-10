@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-09T15:12:42.643Z",
+  "updatedAt": "2026-12-10T13:56:52.793Z",
   "problems": [
     {
       "frontendId": "94",
@@ -104,6 +104,26 @@
           "path": "0110-balanced-binary-tree/0110-balanced-binary-tree.py",
           "sha": "f39f3121f53c10270c04f5a02b38e1355686172f",
           "lastSyncedAt": "2026-12-09T15:12:42.643Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "111",
+      "title": "Minimum Depth of Binary Tree",
+      "slug": "minimum-depth-of-binary-tree",
+      "problemName": "0111-minimum-depth-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-depth-of-binary-tree/",
+      "folderPath": "0111-minimum-depth-of-binary-tree/",
+      "readmePath": "0111-minimum-depth-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0111-minimum-depth-of-binary-tree.py",
+          "path": "0111-minimum-depth-of-binary-tree/0111-minimum-depth-of-binary-tree.py",
+          "sha": "9921752d0f44078b3c78c321c27e4a90218f5e90",
+          "lastSyncedAt": "2026-12-10T13:56:52.793Z"
         }
       ]
     }
