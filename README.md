@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 27 | 27 | 0 | 0 |
+| 28 | 28 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 26 days | 26 days | 26 |
+| 27 days | 27 days | 27 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-28 | 1 |
 | 2026-11-29 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 2 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
+| 2026-12-12 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 37% |
-| Binary Tree | 8 | 30% |
-| Tree | 8 | 30% |
-| Depth-First Search | 7 | 26% |
-| Math | 6 | 22% |
-| String | 6 | 22% |
-| Breadth-First Search | 5 | 19% |
-| Two Pointers | 4 | 15% |
-| Dynamic Programming | 3 | 11% |
+| Array | 11 | 39% |
+| Binary Tree | 8 | 29% |
+| Tree | 8 | 29% |
+| Depth-First Search | 7 | 25% |
+| Math | 6 | 21% |
+| String | 6 | 21% |
+| Breadth-First Search | 5 | 18% |
+| Dynamic Programming | 4 | 14% |
+| Two Pointers | 4 | 14% |
 | Binary Search | 2 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 10 |
+| [Array](Topics/array/) | 11 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 8 |
@@ -59,7 +59,7 @@ Contains topicwise list of solved problems.
 | [Breadth-First Search](Topics/breadth-first-search/) | 5 |
 | [Depth-First Search](Topics/depth-first-search/) | 7 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 2 |
