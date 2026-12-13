@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 28 | 28 | 0 | 0 |
+| 29 | 29 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 27 days | 27 days | 27 |
+| 28 days | 28 days | 28 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-29 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
+| 2026-12-13 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 11 | 39% |
-| Binary Tree | 8 | 29% |
-| Tree | 8 | 29% |
-| Depth-First Search | 7 | 25% |
+| Array | 11 | 38% |
+| Binary Tree | 8 | 28% |
+| Tree | 8 | 28% |
+| Depth-First Search | 7 | 24% |
+| String | 7 | 24% |
 | Math | 6 | 21% |
-| String | 6 | 21% |
-| Breadth-First Search | 5 | 18% |
+| Breadth-First Search | 5 | 17% |
+| Two Pointers | 5 | 17% |
 | Dynamic Programming | 4 | 14% |
-| Two Pointers | 4 | 14% |
 | Binary Search | 2 | 7% |
 
 ## Topics
@@ -70,10 +70,10 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 6 |
+| [String](Topics/string/) | 7 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 8 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 4 |
+| [Two Pointers](Topics/two-pointers/) | 5 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
