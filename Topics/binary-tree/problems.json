@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-16T00:42:21.364Z",
+  "updatedAt": "2026-12-17T16:07:45.403Z",
   "problems": [
     {
       "frontendId": "94",
@@ -184,6 +184,26 @@
           "path": "0144-binary-tree-preorder-traversal/0144-binary-tree-preorder-traversal.py",
           "sha": "01f49d202578a8b44b727978cc68aa782714077e",
           "lastSyncedAt": "2026-12-16T00:42:21.364Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "145",
+      "title": "Binary Tree Postorder Traversal",
+      "slug": "binary-tree-postorder-traversal",
+      "problemName": "0145-binary-tree-postorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+      "folderPath": "0145-binary-tree-postorder-traversal/",
+      "readmePath": "0145-binary-tree-postorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0145-binary-tree-postorder-traversal.py",
+          "path": "0145-binary-tree-postorder-traversal/0145-binary-tree-postorder-traversal.py",
+          "sha": "37ed5b5de5ec450e2db57a43bca2c2b48f045f61",
+          "lastSyncedAt": "2026-12-17T16:07:45.403Z"
         }
       ]
     }
