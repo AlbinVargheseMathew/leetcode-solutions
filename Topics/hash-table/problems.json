@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-15T01:26:13.538Z",
+  "updatedAt": "2026-12-18T14:36:07.439Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "0141-linked-list-cycle/0141-linked-list-cycle.py",
           "sha": "85bb18ecc58d7c35db29f7120a326e56630f1024",
           "lastSyncedAt": "2026-12-15T01:26:13.538Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "0169-majority-element/",
+      "readmePath": "0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0169-majority-element.py",
+          "path": "0169-majority-element/0169-majority-element.py",
+          "sha": "1a06230a1ccb4e7f5a74fe54f7714f0af9770e70",
+          "lastSyncedAt": "2026-12-18T14:36:07.439Z"
         }
       ]
     }
