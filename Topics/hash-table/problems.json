@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-19T13:18:27.894Z",
+  "updatedAt": "2026-12-20T12:14:28.674Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.py",
           "sha": "2d56f7404591904d1495bce844ae61d31c97ce83",
           "lastSyncedAt": "2026-12-19T13:18:27.894Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "0219-contains-duplicate-ii/",
+      "readmePath": "0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0219-contains-duplicate-ii.py",
+          "path": "0219-contains-duplicate-ii/0219-contains-duplicate-ii.py",
+          "sha": "0a8723ab98de2ffdb23de4c2d0324aaebb634399",
+          "lastSyncedAt": "2026-12-20T12:14:28.674Z"
         }
       ]
     }
