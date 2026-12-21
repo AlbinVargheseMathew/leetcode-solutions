@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-20T12:14:28.674Z",
+  "updatedAt": "2026-12-21T15:06:20.166Z",
   "problems": [
     {
       "frontendId": "1",
@@ -304,6 +304,26 @@
           "path": "0219-contains-duplicate-ii/0219-contains-duplicate-ii.py",
           "sha": "0a8723ab98de2ffdb23de4c2d0324aaebb634399",
           "lastSyncedAt": "2026-12-20T12:14:28.674Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "228",
+      "title": "Summary Ranges",
+      "slug": "summary-ranges",
+      "problemName": "0228-summary-ranges",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/summary-ranges/",
+      "folderPath": "0228-summary-ranges/",
+      "readmePath": "0228-summary-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0228-summary-ranges.py",
+          "path": "0228-summary-ranges/0228-summary-ranges.py",
+          "sha": "fd7af79a3190f2597e7755fcc1bcb998fa55b4b6",
+          "lastSyncedAt": "2026-12-21T15:06:20.166Z"
         }
       ]
     }
