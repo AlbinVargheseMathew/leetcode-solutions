@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 35 | 35 | 0 | 0 |
+| 36 | 36 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 28 days | 34 |
+| 7 days | 28 days | 35 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 2 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 14 | 40% |
-| Binary Tree | 10 | 29% |
-| Tree | 10 | 29% |
-| Depth-First Search | 9 | 26% |
-| String | 7 | 20% |
+| Array | 15 | 42% |
+| Binary Tree | 10 | 28% |
+| Tree | 10 | 28% |
+| Depth-First Search | 9 | 25% |
+| String | 7 | 19% |
 | Hash Table | 6 | 17% |
 | Math | 6 | 17% |
 | Two Pointers | 6 | 17% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 15 |
+| [Array](Topics/array/) | 16 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 10 |
