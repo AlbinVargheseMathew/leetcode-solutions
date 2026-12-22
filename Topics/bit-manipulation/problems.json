@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T06:01:20.919Z",
+  "updatedAt": "2026-12-22T13:34:55.743Z",
   "problems": [
     {
       "frontendId": "67",
@@ -24,6 +24,26 @@
           "path": "0067-add-binary/0067-add-binary.py",
           "sha": "4de92bc0f324b9a8a92ce4c953c0f1a330375406",
           "lastSyncedAt": "2026-12-01T06:01:20.919Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "0268-missing-number/",
+      "readmePath": "0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0268-missing-number.py",
+          "path": "0268-missing-number/0268-missing-number.py",
+          "sha": "041d2b45498677d285b8407f94d19c4de6995559",
+          "lastSyncedAt": "2026-12-22T13:34:55.743Z"
         }
       ]
     }
