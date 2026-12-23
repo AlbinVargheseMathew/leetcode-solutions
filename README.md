@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 37 | 37 | 0 | 0 |
+| 38 | 38 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 8 days | 28 days | 36 |
+| 9 days | 28 days | 37 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-08 | 1 |
 | 2026-12-09 | 2 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 16 | 43% |
-| Binary Tree | 10 | 27% |
-| Tree | 10 | 27% |
+| Array | 17 | 45% |
+| Binary Tree | 10 | 26% |
+| Tree | 10 | 26% |
 | Depth-First Search | 9 | 24% |
-| Hash Table | 7 | 19% |
-| Math | 7 | 19% |
-| String | 7 | 19% |
-| Two Pointers | 6 | 16% |
-| Breadth-First Search | 5 | 14% |
+| Hash Table | 7 | 18% |
+| Math | 7 | 18% |
+| String | 7 | 18% |
+| Two Pointers | 7 | 18% |
+| Breadth-First Search | 5 | 13% |
 | Dynamic Programming | 4 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 17 |
+| [Array](Topics/array/) | 18 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 10 |
@@ -78,6 +78,6 @@ Contains topicwise list of solved problems.
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 10 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Two Pointers](Topics/two-pointers/) | 7 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
