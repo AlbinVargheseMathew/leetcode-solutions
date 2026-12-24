@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-24T13:59:04.935Z",
+  "updatedAt": "2026-12-24T14:00:26.215Z",
   "problems": [
     {
       "frontendId": "21",
@@ -43,7 +43,7 @@
           "filename": "0083-remove-duplicates-from-sorted-list.py",
           "path": "0083-remove-duplicates-from-sorted-list/0083-remove-duplicates-from-sorted-list.py",
           "sha": "5eb5bfa7598bbb578bca99a37425dc276ca161de",
-          "lastSyncedAt": "2026-12-02T08:16:27.327Z"
+          "lastSyncedAt": "2026-12-24T14:00:26.215Z"
         }
       ]
     },
