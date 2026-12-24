@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-24T14:00:59.052Z",
+  "updatedAt": "2026-12-24T14:01:34.760Z",
   "problems": [
     {
       "frontendId": "26",
@@ -83,7 +83,7 @@
           "filename": "0088-merge-sorted-array.py",
           "path": "0088-merge-sorted-array/0088-merge-sorted-array.py",
           "sha": "68ee4168a60a0f14bf34bb8000e260cd0f01267a",
-          "lastSyncedAt": "2026-12-01T06:02:25.287Z"
+          "lastSyncedAt": "2026-12-24T14:01:34.760Z"
         }
       ]
     },
