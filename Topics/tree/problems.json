@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-17T16:07:45.403Z",
+  "updatedAt": "2026-12-24T13:58:23.878Z",
   "problems": [
     {
       "frontendId": "94",
@@ -203,7 +203,7 @@
           "filename": "0145-binary-tree-postorder-traversal.py",
           "path": "0145-binary-tree-postorder-traversal/0145-binary-tree-postorder-traversal.py",
           "sha": "37ed5b5de5ec450e2db57a43bca2c2b48f045f61",
-          "lastSyncedAt": "2026-12-17T16:07:45.403Z"
+          "lastSyncedAt": "2026-12-24T13:58:23.878Z"
         }
       ]
     }
