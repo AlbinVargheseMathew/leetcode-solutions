@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-24T13:54:43.176Z",
+  "updatedAt": "2026-12-24T13:57:25.127Z",
   "problems": [
     {
       "frontendId": "303",
@@ -23,7 +23,7 @@
           "filename": "0303-range-sum-query-immutable.py",
           "path": "0303-range-sum-query-immutable/0303-range-sum-query-immutable.py",
           "sha": "8c93bc74bd5b3aa344c0ecf26fdb60245ebe51dd",
-          "lastSyncedAt": "2026-12-24T13:54:43.176Z"
+          "lastSyncedAt": "2026-12-24T13:57:25.127Z"
         }
       ]
     }
