@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-24T13:59:02.654Z",
+  "updatedAt": "2026-12-24T14:00:04.935Z",
   "problems": [
     {
       "frontendId": "70",
@@ -63,7 +63,7 @@
           "filename": "0119-pascals-triangle-ii.py",
           "path": "0119-pascals-triangle-ii/0119-pascals-triangle-ii.py",
           "sha": "6ef76b04d1b1620e430ae46d30bfddbb575d9b15",
-          "lastSyncedAt": "2026-12-05T17:46:00.644Z"
+          "lastSyncedAt": "2026-12-24T14:00:04.935Z"
         }
       ]
     },
