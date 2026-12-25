@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-24T14:01:34.760Z",
+  "updatedAt": "2026-12-25T04:21:42.757Z",
   "problems": [
     {
       "frontendId": "88",
@@ -84,6 +84,26 @@
           "path": "0268-missing-number/0268-missing-number.py",
           "sha": "041d2b45498677d285b8407f94d19c4de6995559",
           "lastSyncedAt": "2026-12-24T13:57:39.105Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "0349-intersection-of-two-arrays/",
+      "readmePath": "0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0349-intersection-of-two-arrays.py",
+          "path": "0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
+          "sha": "6e35011879ae5d1d6651ae495372abefbbf09bbf",
+          "lastSyncedAt": "2026-12-25T04:21:42.757Z"
         }
       ]
     }
