@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 40 | 39 | 1 | 0 |
+| 41 | 40 | 1 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 39 days | 39 days | 39 |
+| 40 days | 40 days | 40 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
@@ -29,28 +28,29 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 19 | 48% |
-| Binary Tree | 10 | 25% |
-| Tree | 10 | 25% |
-| Depth-First Search | 9 | 23% |
-| Hash Table | 7 | 18% |
-| Math | 7 | 18% |
-| String | 7 | 18% |
-| Two Pointers | 7 | 18% |
-| Breadth-First Search | 5 | 13% |
-| Dynamic Programming | 4 | 10% |
+| Array | 20 | 49% |
+| Binary Tree | 10 | 24% |
+| Tree | 10 | 24% |
+| Depth-First Search | 9 | 22% |
+| Hash Table | 8 | 20% |
+| Two Pointers | 8 | 20% |
+| Math | 7 | 17% |
+| String | 7 | 17% |
+| Breadth-First Search | 5 | 12% |
+| Sorting | 5 | 12% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 19 |
-| [Binary Search](Topics/binary-search/) | 3 |
+| [Array](Topics/array/) | 20 |
+| [Binary Search](Topics/binary-search/) | 4 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 10 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
@@ -64,7 +64,7 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 4 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
-| [Hash Table](Topics/hash-table/) | 7 |
+| [Hash Table](Topics/hash-table/) | 8 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 3 |
 | [Math](Topics/math/) | 7 |
@@ -74,12 +74,12 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 4 |
+| [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 7 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 10 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
