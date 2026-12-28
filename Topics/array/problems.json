@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T17:28:34.064Z",
+  "updatedAt": "2026-12-28T07:08:15.290Z",
   "problems": [
     {
       "frontendId": "1",
@@ -424,6 +424,26 @@
           "path": "0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.py",
           "sha": "794a047913f23dd68d4ba58237febca0767fc8d4",
           "lastSyncedAt": "2026-12-26T17:28:34.064Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "414",
+      "title": "Third Maximum Number",
+      "slug": "third-maximum-number",
+      "problemName": "0414-third-maximum-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/third-maximum-number/",
+      "folderPath": "0414-third-maximum-number/",
+      "readmePath": "0414-third-maximum-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0414-third-maximum-number.py",
+          "path": "0414-third-maximum-number/0414-third-maximum-number.py",
+          "sha": "bd78bb972da76a97a7438bead513c9f496320670",
+          "lastSyncedAt": "2026-12-28T07:08:15.290Z"
         }
       ]
     }
